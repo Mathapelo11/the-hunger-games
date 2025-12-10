@@ -1,0 +1,7 @@
+{
+  "name": "Muse - Creative Writing AI",
+  "description": "A minimalist, glassmorphic creative writing assistant that generates stories, poems, and prose based on themes, user context, and length preferences using Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
